@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"g-plan","type":"group","x":-40,"y":-60,"width":700,"height":640,"label":"Plan","color":"5"},
+		{"id":"g-go","type":"group","x":760,"y":-60,"width":760,"height":640,"label":"Go","color":"4"},
+		{"id":"idea","type":"text","x":0,"y":0,"width":280,"height":230,"color":"3","text":"## Start here\n\n1. Pick a place\n2. Check the **budget**\n3. Pack ==one bag=="},
+		{"id":"budget","type":"file","file":"Notes/Travel Budget.md","x":340,"y":0,"width":280,"height":540},
+		{"id":"pack","type":"file","file":"Notes/Packing List.md","x":0,"y":280,"width":280,"height":260},
+		{"id":"photo","type":"file","file":"Attachments/kyoto.png","x":800,"y":0,"width":320,"height":200},
+		{"id":"kyoto","type":"file","file":"Places/Kyoto.md","x":1180,"y":0,"width":300,"height":540},
+		{"id":"food","type":"text","x":800,"y":260,"width":320,"height":280,"color":"2","text":"## On the road\n\nEat first, plan later.\n\nSee [[Street Food]] and [[Train Rides]]."}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"idea","fromSide":"right","toNode":"budget","toSide":"left","label":"costs"},
+		{"id":"e2","fromNode":"idea","fromSide":"bottom","toNode":"pack","toSide":"top"},
+		{"id":"e3","fromNode":"budget","fromSide":"right","toNode":"photo","toSide":"left","label":"book it","color":"4"},
+		{"id":"e4","fromNode":"photo","fromSide":"right","toNode":"kyoto","toSide":"left"},
+		{"id":"e5","fromNode":"photo","fromSide":"bottom","toNode":"food","toSide":"top"}
+	]
+}

@@ -1,0 +1,84 @@
+filters:
+  and:
+    - file.hasTag("places")
+formulas:
+  stars: '"★".repeat(rating)'
+  per_day: (budget / days).round(0)
+properties:
+  file.name:
+    displayName: Place
+  note.country:
+    displayName: Country
+  note.continent:
+    displayName: Continent
+  note.status:
+    displayName: Status
+  note.days:
+    displayName: Days
+  note.budget:
+    displayName: Budget ($)
+  note.trip_date:
+    displayName: Date
+  formula.stars:
+    displayName: Rating
+  formula.per_day:
+    displayName: Per day ($)
+views:
+  - type: cards
+    name: Gallery
+    order:
+      - file.name
+      - country
+      - formula.stars
+    sort:
+      - property: trip_date
+        direction: ASC
+    image: note.cover
+    imageAspectRatio: 0.625
+    cardSize: 200
+  - type: map
+    name: Map
+    order:
+      - file.name
+      - country
+      - status
+    coordinates: note.coordinates
+    markerIcon: note.icon
+    markerColor: note.color
+    center: "[20, 15]"
+    defaultZoom: 1
+    mapHeight: 420
+  - type: table
+    name: Budget
+    order:
+      - file.name
+      - status
+      - trip_date
+      - days
+      - budget
+      - formula.per_day
+    sort:
+      - property: trip_date
+        direction: ASC
+    summaries:
+      days: Sum
+      budget: Sum
+      formula.per_day: Average
+  - type: kanban
+    name: Board
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - Wishlist
+      - Booked
+      - Visited
+    order:
+      - file.name
+      - country
+      - formula.stars
+  - type: list
+    name: List
+    order:
+      - file.name
+      - country
