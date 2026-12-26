@@ -99,7 +99,11 @@ plugins:
   recent-notes: false
   spacer: true
   bases-page: true
-  note-properties: true
+  note-properties:
+      includeAll: true
+      excludedProperties:
+        - permalink
+        - cover
   obsidian-plugin-excalidraw: true
 layout:
   groups:
