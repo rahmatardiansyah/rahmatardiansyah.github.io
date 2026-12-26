@@ -17,7 +17,7 @@ related:
 ---
 ![[kyoto.png]]
 
-Eight places, a few notes, and one page that uses nearly everything. Write in **Obsidian**, publish with **Glint**. Hover over [[Kyoto]] for a preview, or press `Ctrl K` to search. lorem
+Eight places, a few notes, and one page that uses nearly everything. Write in **Obsidian**, publish with **Glint**. Hover over [[Kyoto]] for a preview, or press `Ctrl K` to search.
 
 > [!tip] Everything here is a plain file
 > This page is `Welcome.md`. The gallery, map, board, and sketch below are files in the same vault.
